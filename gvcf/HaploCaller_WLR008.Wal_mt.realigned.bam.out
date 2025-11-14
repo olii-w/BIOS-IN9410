@@ -1,0 +1,61 @@
+Using GATK jar /cluster/software/EL9/easybuild/software/GATK/4.3.0.0-GCCcore-11.3.0-Java-11/gatk-package-4.3.0.0-local.jar
+Running:
+    java -Dsamjdk.use_async_io_read_samtools=false -Dsamjdk.use_async_io_write_samtools=true -Dsamjdk.use_async_io_write_tribble=false -Dsamjdk.compression_level=2 -jar /cluster/software/EL9/easybuild/software/GATK/4.3.0.0-GCCcore-11.3.0-Java-11/gatk-package-4.3.0.0-local.jar HaplotypeCaller -R Orosv1mt.fasta -I WLR008.Wal_mt.realigned.bam --ploidy 1 -O gvcf/WLR008.Wal_mt.realigned.bam.gvcf.gz -ERC GVCF
+14:32:43.931 INFO  NativeLibraryLoader - Loading libgkl_compression.so from jar:file:/cluster/software/EL9/easybuild/software/GATK/4.3.0.0-GCCcore-11.3.0-Java-11/gatk-package-4.3.0.0-local.jar!/com/intel/gkl/native/libgkl_compression.so
+14:32:44.099 INFO  HaplotypeCaller - ------------------------------------------------------------
+14:32:44.100 INFO  HaplotypeCaller - The Genome Analysis Toolkit (GATK) v4.3.0.0
+14:32:44.100 INFO  HaplotypeCaller - For support and documentation go to https://software.broadinstitute.org/gatk/
+14:32:44.100 INFO  HaplotypeCaller - Executing as ec-oliwiaw@c1-28.fox on Linux v5.14.0-570.37.1.el9_6.x86_64 amd64
+14:32:44.100 INFO  HaplotypeCaller - Java runtime: OpenJDK 64-Bit Server VM v11.0.18+10
+14:32:44.100 INFO  HaplotypeCaller - Start Date/Time: November 14, 2025 at 2:32:43 PM CET
+14:32:44.100 INFO  HaplotypeCaller - ------------------------------------------------------------
+14:32:44.100 INFO  HaplotypeCaller - ------------------------------------------------------------
+14:32:44.101 INFO  HaplotypeCaller - HTSJDK Version: 3.0.1
+14:32:44.101 INFO  HaplotypeCaller - Picard Version: 2.27.5
+14:32:44.102 INFO  HaplotypeCaller - Built for Spark Version: 2.4.5
+14:32:44.102 INFO  HaplotypeCaller - HTSJDK Defaults.COMPRESSION_LEVEL : 2
+14:32:44.102 INFO  HaplotypeCaller - HTSJDK Defaults.USE_ASYNC_IO_READ_FOR_SAMTOOLS : false
+14:32:44.102 INFO  HaplotypeCaller - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_SAMTOOLS : true
+14:32:44.102 INFO  HaplotypeCaller - HTSJDK Defaults.USE_ASYNC_IO_WRITE_FOR_TRIBBLE : false
+14:32:44.102 INFO  HaplotypeCaller - Deflater: IntelDeflater
+14:32:44.102 INFO  HaplotypeCaller - Inflater: IntelInflater
+14:32:44.102 INFO  HaplotypeCaller - GCS max retries/reopens: 20
+14:32:44.103 INFO  HaplotypeCaller - Requester pays: disabled
+14:32:44.103 INFO  HaplotypeCaller - Initializing engine
+WARNING: BAM index file /fp/homes01/u01/ec-oliwiaw/BIOS-IN9410/walrus_SNP_calling/WLR008.Wal_mt.realigned.bai is older than BAM /fp/homes01/u01/ec-oliwiaw/BIOS-IN9410/walrus_SNP_calling/WLR008.Wal_mt.realigned.bam
+14:32:44.377 INFO  HaplotypeCaller - Done initializing engine
+14:32:44.382 INFO  HaplotypeCallerEngine - Tool is in reference confidence mode and the annotation, the following changes will be made to any specified annotations: 'StrandBiasBySample' will be enabled. 'ChromosomeCounts', 'FisherStrand', 'StrandOddsRatio' and 'QualByDepth' annotations have been disabled
+14:32:44.387 INFO  HaplotypeCallerEngine - Currently, physical phasing is only available for diploid samples.
+14:32:44.387 INFO  HaplotypeCallerEngine - Standard Emitting and Calling confidence set to -0.0 for reference-model confidence output
+14:32:44.387 INFO  HaplotypeCallerEngine - All sites annotated with PLs forced to true for reference-model confidence output
+14:32:44.414 INFO  NativeLibraryLoader - Loading libgkl_utils.so from jar:file:/cluster/software/EL9/easybuild/software/GATK/4.3.0.0-GCCcore-11.3.0-Java-11/gatk-package-4.3.0.0-local.jar!/com/intel/gkl/native/libgkl_utils.so
+14:32:44.440 INFO  NativeLibraryLoader - Loading libgkl_pairhmm_omp.so from jar:file:/cluster/software/EL9/easybuild/software/GATK/4.3.0.0-GCCcore-11.3.0-Java-11/gatk-package-4.3.0.0-local.jar!/com/intel/gkl/native/libgkl_pairhmm_omp.so
+14:32:44.452 INFO  IntelPairHmm - Flush-to-zero (FTZ) is enabled when running PairHMM
+14:32:44.453 INFO  IntelPairHmm - Available threads: 1
+14:32:44.454 INFO  IntelPairHmm - Requested threads: 4
+14:32:44.463 WARN  IntelPairHmm - Using 1 available threads, but 4 were requested
+14:32:44.463 INFO  PairHMM - Using the OpenMP multi-threaded AVX-accelerated native PairHMM implementation
+14:32:44.532 INFO  ProgressMeter - Starting traversal
+14:32:44.532 INFO  ProgressMeter -        Current Locus  Elapsed Minutes     Regions Processed   Regions/Minute
+14:32:46.523 WARN  InbreedingCoeff - InbreedingCoeff will not be calculated at position NC_004029.2:162 and possibly subsequent; at least 10 samples must have called genotypes
+14:33:01.205 INFO  ProgressMeter -     NC_004029.2:3641              0.3                    20             72.0
+14:33:14.918 INFO  ProgressMeter -     NC_004029.2:7717              0.5                    40             79.0
+14:33:28.004 INFO  ProgressMeter -    NC_004029.2:13228              0.7                    70             96.6
+14:33:32.934 INFO  HaplotypeCaller - 0 read(s) filtered by: MappingQualityReadFilter 
+0 read(s) filtered by: MappingQualityAvailableReadFilter 
+0 read(s) filtered by: MappedReadFilter 
+0 read(s) filtered by: NotSecondaryAlignmentReadFilter 
+0 read(s) filtered by: NotDuplicateReadFilter 
+0 read(s) filtered by: PassesVendorQualityCheckReadFilter 
+0 read(s) filtered by: NonZeroReferenceLengthAlignmentReadFilter 
+0 read(s) filtered by: GoodCigarReadFilter 
+0 read(s) filtered by: WellformedReadFilter 
+0 total reads filtered
+14:33:32.949 INFO  ProgressMeter -    NC_004029.2:14984              0.8                    87            107.8
+14:33:32.949 INFO  ProgressMeter - Traversal complete. Processed 87 total regions in 0.8 minutes.
+14:33:32.957 INFO  VectorLoglessPairHMM - Time spent in setup for JNI call : 0.034396904
+14:33:32.957 INFO  PairHMM - Total compute time in PairHMM computeLogLikelihoods() : 16.635448533
+14:33:32.957 INFO  SmithWatermanAligner - Total compute time in java Smith-Waterman : 18.14 sec
+14:33:32.958 INFO  HaplotypeCaller - Shutting down engine
+[November 14, 2025 at 2:33:32 PM CET] org.broadinstitute.hellbender.tools.walkers.haplotypecaller.HaplotypeCaller done. Elapsed time: 0.82 minutes.
+Runtime.totalMemory()=2076049408

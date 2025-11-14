@@ -1,0 +1,27 @@
+Starting job 2123892 on c1-28 on Fox at Fri Nov 14 14:26:00 CET 2025
+
+To execute Trimmomatic run: java -jar $EBROOTTRIMMOMATIC/trimmomatic-0.39.jar
+
+Job 2123892 consumed 0.0 billing hours from project ec34.
+
+Submitted 2025-11-14T14:25:31; waited 29.0 seconds in the queue after becoming eligible to run.
+
+Requested wallclock time: 3.0 hours
+Elapsed wallclock time:   14.0 seconds
+
+Job failed.
+
+Task and CPU statistics:
+ID             CPUs  Tasks  CPU util                Start  Elapsed  Exit status
+2123892           1            0.0 %  2025-11-14T14:26:00   14.0 s  2 (shell builtin error)
+2123892.batch     1      1    93.3 %  2025-11-14T14:26:00   14.0 s  2 (shell builtin error)
+
+Used CPU time:   13.1 CPU seconds
+Unused CPU time: 0.9 CPU seconds
+
+Memory statistics, in MiB:
+ID              Alloc   Usage
+2123892        1024.0        
+2123892.batch  1024.0     0.3
+
+Job 2123892 completed at Fri Nov 14 14:26:14 CET 2025

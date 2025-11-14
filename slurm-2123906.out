@@ -1,0 +1,29 @@
+Starting job 2123906 on c1-28 on Fox at Fri Nov 14 14:32:30 CET 2025
+
+To execute Trimmomatic run: java -jar $EBROOTTRIMMOMATIC/trimmomatic-0.39.jar
+$FILENAME HaplotypeCalled
+Finished running jobs
+
+Job 2123906 consumed 0.0 billing hours from project ec34.
+
+Submitted 2025-11-14T14:32:18; waited 12.0 seconds in the queue after becoming eligible to run.
+
+Requested wallclock time: 3.0 hours
+Elapsed wallclock time:   1.1 minutes
+
+Job exited normally.
+
+Task and CPU statistics:
+ID             CPUs  Tasks  CPU util                Start  Elapsed  Exit status
+2123906           1            0.0 %  2025-11-14T14:32:30   63.0 s  0
+2123906.batch     1      1    97.3 %  2025-11-14T14:32:30   63.0 s  0
+
+Used CPU time:   1.0 CPU minutes
+Unused CPU time: 1.7 CPU seconds
+
+Memory statistics, in MiB:
+ID              Alloc   Usage
+2123906        1024.0        
+2123906.batch  1024.0   756.8
+
+Job 2123906 completed at Fri Nov 14 14:33:33 CET 2025
